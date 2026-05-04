@@ -1,1 +1,1 @@
-# responsible-sustainable-travel-linkedin-group
+# Responsible & Sustainable Travel LinkedIn Group
